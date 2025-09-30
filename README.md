@@ -62,10 +62,10 @@ The dataset includes order-level transactions with the following columns:
 
 ## 📷 Dashboard Screenshots
 ### Sales Overview
-![Sales Overview](path-to-your-image-1.png)
+![Sales Overview](sales.png)
 
 ### Best/Worst Sellers
-![Best/Worst Sellers](path-to-your-image-2.png)
+![Best/Worst Sellers](best_worst.png)
 
 ---
 
@@ -75,4 +75,4 @@ This project demonstrates how raw data can be transformed into **interactive das
 ---
 
 ## 🔗 Connect
-If you liked this project, feel free to connect with me on [LinkedIn](your-linkedin-url) 🚀  
+If you liked this project, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/muhammad-nafay-aftab739/) 🚀  
