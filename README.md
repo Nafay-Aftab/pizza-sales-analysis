@@ -62,7 +62,7 @@ The dataset includes order-level transactions with the following columns:
 
 ## 📷 Dashboard Screenshots
 ### Sales Overview
-![Sales Overview](sales.png)
+![Sales Overview](SALES.png)
 
 ### Best/Worst Sellers
 ![Best/Worst Sellers](best_worst.png)
